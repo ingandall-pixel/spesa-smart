@@ -16,11 +16,6 @@
       "completato": false
     },
     {
-      "id": 1795347240231,
-      "nome": "Olio",
-      "completato": false
-    },
-    {
       "id": 1791985585000,
       "nome": "Cipolle",
       "completato": true
@@ -238,6 +233,11 @@
     {
       "id": 1795248010728,
       "nome": "Struccante",
+      "completato": true
+    },
+    {
+      "id": 1795347240231,
+      "nome": "Olio",
       "completato": true
     }
   ],
