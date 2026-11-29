@@ -26,11 +26,6 @@
       "completato": true
     },
     {
-      "id": 1791985589178,
-      "nome": "Uva",
-      "completato": true
-    },
-    {
       "id": 1791985607145,
       "nome": "Pasta corta",
       "completato": true
@@ -1145,6 +1140,15 @@
         "completato": true
       },
       "posizioneOriginale": 4
+    },
+    {
+      "tipo": "spesa",
+      "data": {
+        "id": 1791985589178,
+        "nome": "Uva",
+        "completato": true
+      },
+      "posizioneOriginale": 5
     }
   ]
 }
