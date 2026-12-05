@@ -61,11 +61,6 @@
       "completato": false
     },
     {
-      "id": 1796483473936,
-      "nome": "Mutande boxer L",
-      "completato": false
-    },
-    {
       "id": 1796483629891,
       "nome": "Bilancino da cucina",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796483305675,
       "nome": "Spray profumo bagno",
+      "completato": true
+    },
+    {
+      "id": 1796483473936,
+      "nome": "Mutande boxer L",
       "completato": true
     }
   ],
