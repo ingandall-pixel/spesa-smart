@@ -61,11 +61,6 @@
       "completato": false
     },
     {
-      "id": 1796483305675,
-      "nome": "Spray profumo bagno",
-      "completato": false
-    },
-    {
       "id": 1796483473936,
       "nome": "Mutande boxer L",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796483310994,
       "nome": "Spugne",
+      "completato": true
+    },
+    {
+      "id": 1796483305675,
+      "nome": "Spray profumo bagno",
       "completato": true
     }
   ],
