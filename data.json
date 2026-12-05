@@ -21,11 +21,6 @@
       "completato": false
     },
     {
-      "id": 1795953640270,
-      "nome": "Zenzero",
-      "completato": false
-    },
-    {
       "id": 1796464703510,
       "nome": "Carta igienica",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796483638770,
       "nome": "Uova",
+      "completato": true
+    },
+    {
+      "id": 1795953640270,
+      "nome": "Zenzero",
       "completato": true
     }
   ],
