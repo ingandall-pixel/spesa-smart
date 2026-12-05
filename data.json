@@ -31,11 +31,6 @@
       "completato": false
     },
     {
-      "id": 1796464720201,
-      "nome": "Pane",
-      "completato": false
-    },
-    {
       "id": 1796464724837,
       "nome": "Shampoo secco",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796465196016,
       "nome": "Settembrini",
+      "completato": true
+    },
+    {
+      "id": 1796464720201,
+      "nome": "Pane",
       "completato": true
     }
   ],
