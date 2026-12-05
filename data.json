@@ -66,11 +66,6 @@
       "completato": false
     },
     {
-      "id": 1796483638770,
-      "nome": "Uova",
-      "completato": false
-    },
-    {
       "id": 1791985585000,
       "nome": "Cipolle",
       "completato": true
@@ -313,6 +308,11 @@
     {
       "id": 1796483473936,
       "nome": "Mutande boxer L",
+      "completato": true
+    },
+    {
+      "id": 1796483638770,
+      "nome": "Uova",
       "completato": true
     }
   ],
