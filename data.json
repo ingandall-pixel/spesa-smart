@@ -71,11 +71,6 @@
       "completato": false
     },
     {
-      "id": 1796483329864,
-      "nome": "Sacchi spazzatura piccoli",
-      "completato": false
-    },
-    {
       "id": 1796483473936,
       "nome": "Mutande boxer L",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796483623682,
       "nome": "Dosatore liquidi",
+      "completato": true
+    },
+    {
+      "id": 1796483329864,
+      "nome": "Sacchi spazzatura piccoli",
       "completato": true
     }
   ],
