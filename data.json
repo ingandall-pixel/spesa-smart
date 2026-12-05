@@ -81,11 +81,6 @@
       "completato": false
     },
     {
-      "id": 1796483623682,
-      "nome": "Dosatore liquidi",
-      "completato": false
-    },
-    {
       "id": 1796483629891,
       "nome": "Bilancino da cucina",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1795347240231,
       "nome": "Olio",
+      "completato": true
+    },
+    {
+      "id": 1796483623682,
+      "nome": "Dosatore liquidi",
       "completato": true
     }
   ],
