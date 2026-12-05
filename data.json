@@ -6,11 +6,6 @@
       "completato": false
     },
     {
-      "id": 1795346715364,
-      "nome": "Scottex",
-      "completato": false
-    },
-    {
       "id": 1795947963758,
       "nome": "Strumento per le mele",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796464703510,
       "nome": "Carta igienica",
+      "completato": true
+    },
+    {
+      "id": 1795346715364,
+      "nome": "Scottex",
       "completato": true
     }
   ],
