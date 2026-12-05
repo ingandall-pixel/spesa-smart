@@ -6,11 +6,6 @@
       "completato": false
     },
     {
-      "id": 1795252501186,
-      "nome": "Cavoletti di bruxeles",
-      "completato": false
-    },
-    {
       "id": 1795346715364,
       "nome": "Scottex",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1795953640270,
       "nome": "Zenzero",
+      "completato": true
+    },
+    {
+      "id": 1795252501186,
+      "nome": "Cavoletti di bruxeles",
       "completato": true
     }
   ],
