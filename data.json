@@ -41,16 +41,6 @@
       "completato": false
     },
     {
-      "id": 1796465196016,
-      "nome": "Settembrini",
-      "completato": false
-    },
-    {
-      "id": 1796465660962,
-      "nome": "Acqua",
-      "completato": false
-    },
-    {
       "id": 1796483629891,
       "nome": "Bilancino da cucina",
       "completato": false
@@ -313,6 +303,16 @@
     {
       "id": 1795252501186,
       "nome": "Cavoletti di bruxeles",
+      "completato": true
+    },
+    {
+      "id": 1796465660962,
+      "nome": "Acqua",
+      "completato": true
+    },
+    {
+      "id": 1796465196016,
+      "nome": "Settembrini",
       "completato": true
     }
   ],
