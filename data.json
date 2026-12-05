@@ -51,11 +51,6 @@
       "completato": false
     },
     {
-      "id": 1796464747488,
-      "nome": "Uva",
-      "completato": false
-    },
-    {
       "id": 1791985585000,
       "nome": "Cipolle",
       "completato": true
@@ -1184,6 +1179,15 @@
         "completato": true
       },
       "posizioneOriginale": 5
+    },
+    {
+      "tipo": "spesa",
+      "data": {
+        "id": 1796464747488,
+        "nome": "Uva",
+        "completato": false
+      },
+      "posizioneOriginale": 10
     }
   ]
 }
