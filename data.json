@@ -1,11 +1,6 @@
 {
   "spesa": [
     {
-      "id": 1789405991409,
-      "nome": "Verdure da congelare",
-      "completato": false
-    },
-    {
       "id": 1795947963758,
       "nome": "Strumento per le mele",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1795346715364,
       "nome": "Scottex",
+      "completato": true
+    },
+    {
+      "id": 1789405991409,
+      "nome": "Verdure da congelare",
       "completato": true
     }
   ],
