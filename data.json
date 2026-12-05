@@ -21,11 +21,6 @@
       "completato": false
     },
     {
-      "id": 1796464709133,
-      "nome": "Carne",
-      "completato": false
-    },
-    {
       "id": 1796464715073,
       "nome": "Burro d’arachidi",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796464720201,
       "nome": "Pane",
+      "completato": true
+    },
+    {
+      "id": 1796464709133,
+      "nome": "Carne",
       "completato": true
     }
   ],
