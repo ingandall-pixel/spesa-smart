@@ -16,11 +16,6 @@
       "completato": false
     },
     {
-      "id": 1796464703510,
-      "nome": "Carta igienica",
-      "completato": false
-    },
-    {
       "id": 1796464724837,
       "nome": "Shampoo secco",
       "completato": false
@@ -313,6 +308,11 @@
     {
       "id": 1796464715073,
       "nome": "Burro d’arachidi",
+      "completato": true
+    },
+    {
+      "id": 1796464703510,
+      "nome": "Carta igienica",
       "completato": true
     }
   ],
