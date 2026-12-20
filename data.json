@@ -41,11 +41,6 @@
       "completato": false
     },
     {
-      "id": 1797778470102,
-      "nome": "Zucca",
-      "completato": false
-    },
-    {
       "id": 1797778475910,
       "nome": "Pranzo pronto",
       "completato": false
@@ -388,6 +383,11 @@
     {
       "id": 1797778405967,
       "nome": "Cipolle",
+      "completato": true
+    },
+    {
+      "id": 1797778470102,
+      "nome": "Zucca",
       "completato": true
     }
   ],
