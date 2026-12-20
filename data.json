@@ -36,11 +36,6 @@
       "completato": false
     },
     {
-      "id": 1797778475910,
-      "nome": "Pranzo pronto",
-      "completato": false
-    },
-    {
       "id": 1797778485590,
       "nome": "Yogurt",
       "completato": false
@@ -388,6 +383,11 @@
     {
       "id": 1797778491179,
       "nome": "Formaggio gratuggiato",
+      "completato": true
+    },
+    {
+      "id": 1797778475910,
+      "nome": "Pranzo pronto",
       "completato": true
     }
   ],
