@@ -51,11 +51,6 @@
       "completato": false
     },
     {
-      "id": 1797778491179,
-      "nome": "Formaggio gratuggiato",
-      "completato": false
-    },
-    {
       "id": 1797781574637,
       "nome": "Scottex",
       "completato": false
@@ -393,6 +388,11 @@
     {
       "id": 1797778497604,
       "nome": "Sottigliette",
+      "completato": true
+    },
+    {
+      "id": 1797778491179,
+      "nome": "Formaggio gratuggiato",
       "completato": true
     }
   ],
