@@ -41,11 +41,6 @@
       "completato": false
     },
     {
-      "id": 1797778463891,
-      "nome": "Cavolfiore",
-      "completato": false
-    },
-    {
       "id": 1797778470102,
       "nome": "Zucca",
       "completato": false
@@ -1317,6 +1312,15 @@
         "foto": "https://raw.githubusercontent.com/ingandall-pixel/spesa-smart/main/images/buono_1789198736589_bc25rf.jpg"
       },
       "posizioneOriginale": 0
+    },
+    {
+      "tipo": "spesa",
+      "data": {
+        "id": 1797778463891,
+        "nome": "Cavolfiore",
+        "completato": false
+      },
+      "posizioneOriginale": 8
     }
   ]
 }
