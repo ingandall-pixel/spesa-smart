@@ -56,11 +56,6 @@
       "completato": false
     },
     {
-      "id": 1797778497604,
-      "nome": "Sottigliette",
-      "completato": false
-    },
-    {
       "id": 1797781574637,
       "nome": "Scottex",
       "completato": false
@@ -393,6 +388,11 @@
     {
       "id": 1797778482402,
       "nome": "Pane",
+      "completato": true
+    },
+    {
+      "id": 1797778497604,
+      "nome": "Sottigliette",
       "completato": true
     }
   ],
