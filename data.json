@@ -31,11 +31,6 @@
       "completato": false
     },
     {
-      "id": 1797781574637,
-      "nome": "Scottex",
-      "completato": false
-    },
-    {
       "id": 1797781580502,
       "nome": "Igieizzante lavatrice",
       "completato": false
@@ -388,6 +383,11 @@
     {
       "id": 1797778458314,
       "nome": "Sugo pasta rosso",
+      "completato": true
+    },
+    {
+      "id": 1797781574637,
+      "nome": "Scottex",
       "completato": true
     }
   ],
