@@ -11,11 +11,6 @@
       "completato": false
     },
     {
-      "id": 1796483629891,
-      "nome": "Bilancino da cucina",
-      "completato": false
-    },
-    {
       "id": 1797778422257,
       "nome": "Alette pollo",
       "completato": false
@@ -1326,6 +1321,15 @@
         "completato": false
       },
       "posizioneOriginale": 8
+    },
+    {
+      "tipo": "spesa",
+      "data": {
+        "id": 1796483629891,
+        "nome": "Bilancino da cucina",
+        "completato": false
+      },
+      "posizioneOriginale": 2
     }
   ]
 }
