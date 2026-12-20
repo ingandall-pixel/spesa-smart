@@ -16,16 +16,6 @@
       "completato": false
     },
     {
-      "id": 1797778402481,
-      "nome": "Patate",
-      "completato": false
-    },
-    {
-      "id": 1797778405967,
-      "nome": "Cipolle",
-      "completato": false
-    },
-    {
       "id": 1797778422257,
       "nome": "Alette pollo",
       "completato": false
@@ -393,6 +383,16 @@
     {
       "id": 1789405991409,
       "nome": "Verdure da congelare",
+      "completato": true
+    },
+    {
+      "id": 1797778402481,
+      "nome": "Patate",
+      "completato": true
+    },
+    {
+      "id": 1797778405967,
+      "nome": "Cipolle",
       "completato": true
     }
   ],
