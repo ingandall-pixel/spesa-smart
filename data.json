@@ -46,11 +46,6 @@
       "completato": false
     },
     {
-      "id": 1797778482402,
-      "nome": "Pane",
-      "completato": false
-    },
-    {
       "id": 1797778485590,
       "nome": "Yogurt",
       "completato": false
@@ -393,6 +388,11 @@
     {
       "id": 1797778470102,
       "nome": "Zucca",
+      "completato": true
+    },
+    {
+      "id": 1797778482402,
+      "nome": "Pane",
       "completato": true
     }
   ],
