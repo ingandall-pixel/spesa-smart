@@ -31,11 +31,6 @@
       "completato": false
     },
     {
-      "id": 1797778458314,
-      "nome": "Sugo pasta rosso",
-      "completato": false
-    },
-    {
       "id": 1797781574637,
       "nome": "Scottex",
       "completato": false
@@ -388,6 +383,11 @@
     {
       "id": 1797783630713,
       "nome": "Pane hamburger",
+      "completato": true
+    },
+    {
+      "id": 1797778458314,
+      "nome": "Sugo pasta rosso",
       "completato": true
     }
   ],
