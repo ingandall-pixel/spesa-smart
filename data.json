@@ -493,6 +493,12 @@
       "titolo": "Altro",
       "scadenza": "2027-03-17",
       "foto": "https://raw.githubusercontent.com/ingandall-pixel/spesa-smart/main/images/buono_1798051042941_lgmgft.jpg"
+    },
+    {
+      "id": 1798051049960,
+      "titolo": "Altro",
+      "scadenza": "2027-03-17",
+      "foto": "https://raw.githubusercontent.com/ingandall-pixel/spesa-smart/main/images/buono_1798051047052_xrwuv1.jpg"
     }
   ],
   "cestino": [
