@@ -487,6 +487,12 @@
       "titolo": "Alimentari",
       "scadenza": "2027-01-06",
       "foto": "https://raw.githubusercontent.com/ingandall-pixel/spesa-smart/main/images/buono_1792001810666_wd7q0c.jpg"
+    },
+    {
+      "id": 1798051047406,
+      "titolo": "Altro",
+      "scadenza": "2027-03-17",
+      "foto": "https://raw.githubusercontent.com/ingandall-pixel/spesa-smart/main/images/buono_1798051042941_lgmgft.jpg"
     }
   ],
   "cestino": [
